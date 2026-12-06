@@ -1,20 +1,21 @@
 {
-  "version": "2.29.9",
-  "apkVersionCode": 30,
-  "notes": "换源匹配收紧：衍生片不再混入换源面板",
+  "version": "2.29.13",
+  "apkVersionCode": 38,
+  "notes": "修复竖屏短剧全屏后画面缩成中间一条：满屏方向改按片源朝向决定，竖屏短剧保持竖屏并进入沉浸式",
   "patch": {
     "urls": [
+      "https://gitee.com/longxiafan/libre-tvfor-android/releases/download/v2.29.13/patch.zip",
       "https://gitee.com/longxiafan/libre-tvfor-android/raw/master/release/patch.zip"
     ],
-    "sha256": "f5ce63c03258147b68b9ec4799dc076180fa107a78117b55063e56db5c0c4e0a",
-    "size": 10380767
+    "sha256": "424b337e00fdca10669a28c182556a713dc09bdacc111a7e3051b6d29d0770dc",
+    "size": 10385755
   },
   "apk": {
-    "versionCode": 30,
+    "versionCode": 38,
     "urls": [
-      "https://gitee.com/longxiafan/libre-tvfor-android/raw/master/release/app-release.apk"
+      "https://gitee.com/longxiafan/libre-tvfor-android/releases/download/v2.29.13/app-release.apk"
     ],
-    "sha256": "6ee5bdb07c1e791e48bbde9adbb2b19332f3d6876c9f1498a2006deaa447d578",
-    "size": 26650850
+    "sha256": "9336d426c91d73f15a4a3d969f47b010e1e9c58489ccb7f449b93e133e2e6e8a",
+    "size": 26659526
   }
 }
